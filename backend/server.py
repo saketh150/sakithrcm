@@ -1,14 +1,16 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
 from pathlib import Path
-from pydantic import BaseModel, Field, ConfigDict
+from pydantic import BaseModel, Field, ConfigDict, EmailStr
 from typing import List
 import uuid
 from datetime import datetime, timezone
+import asyncio
+import resend
 
 
 ROOT_DIR = Path(__file__).parent
@@ -18,6 +20,10 @@ load_dotenv(ROOT_DIR / '.env')
 mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
+
+# Resend configuration
+resend.api_key = os.environ.get('RESEND_API_KEY', '')
+SENDER_EMAIL = os.environ.get('SENDER_EMAIL', 'onboarding@resend.dev')
 
 # Create the main app without a prefix
 app = FastAPI()
@@ -36,6 +42,29 @@ class StatusCheck(BaseModel):
 
 class StatusCheckCreate(BaseModel):
     client_name: str
+
+class ContactFormSubmission(BaseModel):
+    name: str
+    practice_name: str
+    specialty: str
+    num_physicians: str
+    monthly_collections: str
+    ehr_system: str
+    email: EmailStr
+    phone: str
+
+class ContactFormResponse(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    name: str
+    practice_name: str
+    specialty: str
+    num_physicians: str
+    monthly_collections: str
+    ehr_system: str
+    email: str
+    phone: str
+    submitted_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
 
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
@@ -65,6 +94,57 @@ async def get_status_checks():
             check['timestamp'] = datetime.fromisoformat(check['timestamp'])
     
     return status_checks
+
+@api_router.post("/contact", response_model=ContactFormResponse)
+async def submit_contact_form(form_data: ContactFormSubmission):
+    """Handle contact form submission and send email notification"""
+    
+    # Create response object
+    form_response = ContactFormResponse(**form_data.model_dump())
+    
+    # Store in database
+    doc = form_response.model_dump()
+    doc['submitted_at'] = doc['submitted_at'].isoformat()
+    
+    try:
+        await db.contact_submissions.insert_one(doc)
+    except Exception as e:
+        logger.error(f"Failed to store form submission: {str(e)}")
+        raise HTTPException(status_code=500, detail="Failed to save form submission")
+    
+    # Send email notification (non-blocking)
+    if resend.api_key:
+        try:
+            html_content = f"""
+            <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
+                <h2 style="color: #0D8C8C;">New Free Audit Request</h2>
+                <div style="background-color: #f5f5f5; padding: 20px; border-radius: 5px;">
+                    <p><strong>Name:</strong> {form_data.name}</p>
+                    <p><strong>Practice:</strong> {form_data.practice_name}</p>
+                    <p><strong>Specialty:</strong> {form_data.specialty}</p>
+                    <p><strong>Number of Physicians:</strong> {form_data.num_physicians}</p>
+                    <p><strong>Monthly Collections:</strong> {form_data.monthly_collections}</p>
+                    <p><strong>EHR/PM System:</strong> {form_data.ehr_system}</p>
+                    <p><strong>Email:</strong> {form_data.email}</p>
+                    <p><strong>Phone:</strong> {form_data.phone}</p>
+                </div>
+                <p style="margin-top: 20px; color: #666;">Submitted at: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}</p>
+            </div>
+            """
+            
+            params = {
+                "from": SENDER_EMAIL,
+                "to": [form_data.email],
+                "subject": "Thank You for Requesting a Free Revenue Audit",
+                "html": html_content
+            }
+            
+            email_result = await asyncio.to_thread(resend.Emails.send, params)
+            logger.info(f"Email sent successfully: {email_result.get('id')}")
+        except Exception as e:
+            logger.warning(f"Failed to send email notification: {str(e)}")
+    
+    return form_response
 
 # Include the router in the main app
 app.include_router(api_router)

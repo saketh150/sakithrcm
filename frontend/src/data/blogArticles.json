@@ -1,0 +1,205 @@
+[
+  {
+    "id": "why-denial-rate-higher",
+    "title": "Why Your Denial Rate Is Higher Than You Think",
+    "date": "2025-01-15",
+    "category": "Revenue Optimization",
+    "excerpt": "Most practices only track denials they rework. The real denial rate includes those quietly written off—often 8-12% of gross charges never collected.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When practice managers report denial rates, they typically cite numbers between 5-10%. But this statistic only captures denials that get formally reworked through the revenue cycle system. The reality is far more concerning."
+      },
+      {
+        "type": "heading",
+        "text": "The Hidden Denials"
+      },
+      {
+        "type": "paragraph",
+        "text": "Industry data shows that 30-40% of denied claims are never reworked. They're quietly written off or aged out of the AR system. When you account for these 'silent denials,' the true denial rate at many practices climbs to 15-20% or higher."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Claims denied for timely filing that no one caught in time",
+          "Low-dollar denials ($50-200) that cost more to rework than they're worth",
+          "Complex denials requiring clinical documentation that never gets prioritized",
+          "Denials from secondary payers that fall through the cracks"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why This Matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "If your practice generates $2M in annual charges and your true denial rate is 18%, that's $360,000 in lost revenue every year. Even recovering half of that would fund an additional provider or major practice expansion."
+      },
+      {
+        "type": "heading",
+        "text": "The AI Solution"
+      },
+      {
+        "type": "paragraph",
+        "text": "Modern AI-driven RCM systems like ClearClaim Intelligence track every claim through the entire lifecycle and flag high-risk claims before submission. Instead of fighting denials after the fact, you prevent them from happening. Practices using AI-augmented RCM see first-pass rates of 96%+ versus the industry average of 82-85%."
+      },
+      {
+        "type": "paragraph",
+        "text": "The first step is measuring your true denial rate—including the silent write-offs. That's what our free revenue audit does. We analyze 90 days of your claims data and show you exactly where revenue is leaking."
+      }
+    ]
+  },
+  {
+    "id": "true-cost-inhouse-billing-2025",
+    "title": "The True Cost of In-House Medical Billing in 2025",
+    "date": "2025-01-10",
+    "category": "Cost Analysis",
+    "excerpt": "Salary is just the start. When you factor in benefits, software, training, and lost revenue from errors, in-house billing costs 40-60% more than practices realize.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Most physician practices calculate the cost of in-house billing by adding up staff salaries. A typical medical biller earns $45,000-55,000 annually, so hiring two billers for a 4-physician practice seems reasonable at around $100,000/year."
+      },
+      {
+        "type": "paragraph",
+        "text": "But that's only a fraction of the true cost."
+      },
+      {
+        "type": "heading",
+        "text": "The Complete Cost Breakdown"
+      },
+      {
+        "type": "paragraph",
+        "text": "Here's what practices actually spend on in-house billing:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Base Salary**: $45,000-55,000 per FTE (full-time equivalent)",
+          "**Benefits & Taxes**: Add 30-35% ($13,500-19,250 per FTE)",
+          "**Practice Management Software**: $400-800/provider/month",
+          "**Clearinghouse Fees**: $300-600/month",
+          "**Ongoing Training**: $2,000-4,000/year (ICD-10 updates, payer policy changes)",
+          "**Supervision & Management**: 10-15 hours/month of practice manager or physician time",
+          "**Turnover Cost**: Average biller tenure is 18-24 months; recruitment and training adds $8,000-15,000 per replacement"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For a 4-physician practice, the all-in cost of in-house billing is typically $140,000-180,000 annually—not $100,000."
+      },
+      {
+        "type": "heading",
+        "text": "The Hidden Revenue Loss"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beyond direct costs, in-house billing teams often lack the specialization to optimize revenue:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Coding accuracy**: In-house coders average 92-94% accuracy vs. 98%+ for certified specialist coders",
+          "**Denial management**: In-house teams rework 60-70% of denials vs. 85-90% for specialized RCM firms",
+          "**AR days**: In-house billing averages 45-55 days in AR vs. 35-40 days for optimized RCM operations"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For a practice collecting $1.5M annually, these inefficiencies cost $75,000-120,000 in lost revenue each year."
+      },
+      {
+        "type": "heading",
+        "text": "The Outsourcing Math"
+      },
+      {
+        "type": "paragraph",
+        "text": "A dedicated FTE model from a specialized RCM firm runs $4,800-6,000 per physician annually (at $1,200-1,500/physician/month). For that same 4-physician practice, that's $19,200-24,000/year—an 85% cost reduction."
+      },
+      {
+        "type": "paragraph",
+        "text": "Even percentage-of-collections models (typically 4-6%) come out ahead when you account for the improved collection rates and reduced AR days."
+      },
+      {
+        "type": "paragraph",
+        "text": "The ROI is undeniable: lower cost, higher collections, and zero HR headaches."
+      }
+    ]
+  },
+  {
+    "id": "ai-changing-rcm-small-practices",
+    "title": "How AI Is Changing RCM for Small Practices",
+    "date": "2025-01-05",
+    "category": "Technology",
+    "excerpt": "AI in revenue cycle management isn't just for health systems anymore. Small practices now have access to denial prediction, automated coding checks, and real-time revenue intelligence.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "For years, artificial intelligence in healthcare was limited to large hospital systems with massive IT budgets. Small and mid-size physician practices couldn't access the same tools, leaving them at a competitive disadvantage."
+      },
+      {
+        "type": "paragraph",
+        "text": "That's changed. AI-driven RCM is now accessible to practices of any size—and it's transforming how small practices manage revenue."
+      },
+      {
+        "type": "heading",
+        "text": "What AI Does in RCM"
+      },
+      {
+        "type": "paragraph",
+        "text": "Modern AI-augmented RCM systems analyze every claim in real-time and learn from historical denial patterns. Here's what that looks like in practice:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Denial Prediction**: AI flags claims likely to be denied *before* submission based on payer-specific patterns",
+          "**Automated Coding Validation**: AI cross-checks diagnosis and procedure codes for medical necessity and payer-specific rules",
+          "**Revenue Forecasting**: Predictive analytics show expected cash flow 30-60 days out",
+          "**Smart Worklists**: AI prioritizes which denials to work first based on recovery likelihood and claim value"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Real-World Impact"
+      },
+      {
+        "type": "paragraph",
+        "text": "Practices using AI-driven RCM see measurable improvements:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "First-pass acceptance rates jump from 82-85% (industry average) to 96%+",
+          "Days in AR drop by 20-30%",
+          "Denial rework time decreases by 40-50% as staff focus on high-value claims",
+          "Net collections improve by 3-8% without any change in services rendered"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Midasis Approach: ClearClaim Intelligence"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our ClearClaim Intelligence platform brings enterprise-grade AI to small practices without requiring any IT infrastructure. Every claim is automatically analyzed through a 4-step engine:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Data Capture**: We log every claim by payer, code, modifier, and outcome",
+          "**Pattern Learning**: Our AI identifies which payer-code combinations trigger denials",
+          "**Pre-Submission Scrubbing**: High-risk claims are flagged and corrected before they reach the clearinghouse",
+          "**Client Dashboard**: You get real-time visibility into denial risk and revenue at risk"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The result: practices using ClearClaim Intelligence see first-pass rates above 96% and collect 5-8% more revenue than they did with traditional RCM."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI isn't the future of RCM—it's the present. And small practices can access it today."
+      }
+    ]
+  }
+]
