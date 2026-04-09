@@ -87,8 +87,9 @@ const ContactFormModal = ({ open, onOpenChange }) => {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent
-        className="bg-[#11213A] border border-white/10 text-white max-w-2xl max-h-[90vh] overflow-y-auto"
+        className="bg-[#11213A] border border-white/10 text-white max-w-2xl max-h-[90vh] overflow-y-auto z-[9999]"
         data-testid="contact-form-modal"
+        onPointerDownOutside={(e) => e.preventDefault()}
       >
         <DialogHeader>
           <DialogTitle className="text-2xl font-bold text-white">
