@@ -1,0 +1,107 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 5: Jewel & Luxury meets Archetype 4: Swiss & High-Contrast (Authoritative Dark Tech)",
+  "design_philosophy": "McKinsey meets healthcare tech. Premium, clinical trust, tech-forward. High contrast, sharp geometric precision. Use dark navy as the void, with teal and gold cutting through as sharp laser accents. No generic medical blues—only deep space navy, crisp white typography, and deliberate negative space.",
+  "colors": {
+    "background": {
+      "default": "#0A1628",
+      "surface": "#11213A",
+      "surface_elevated": "#1A2E4C"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#9BAECA",
+      "accent": "#0D8C8C",
+      "muted": "#5C7392"
+    },
+    "brand": {
+      "primary": "#0D8C8C",
+      "primary_hover": "#0A7272",
+      "accent": "#E8A020",
+      "accent_hover": "#C9881A"
+    },
+    "border": {
+      "default": "rgba(255, 255, 255, 0.1)",
+      "focus": "#0D8C8C",
+      "glass": "rgba(255, 255, 255, 0.05)"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Montserrat, sans-serif",
+      "body": "Inter, sans-serif"
+    },
+    "sizes": {
+      "h1": "text-5xl md:text-6xl font-black tracking-tighter leading-tight",
+      "h2": "text-3xl md:text-4xl font-bold tracking-tight leading-snug",
+      "h3": "text-2xl md:text-3xl font-semibold tracking-tight",
+      "h4": "text-xl md:text-2xl font-medium",
+      "body": "text-base leading-relaxed text-[#9BAECA]",
+      "small": "text-sm text-[#5C7392]",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-[#E8A020]"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12 lg:px-20",
+    "section_padding": "py-24 md:py-32",
+    "grid_strategy": "Use asymmetric bento grids for features. Use mode: 'TETRIS' for marketing sections.",
+    "border_radius": "rounded-none",
+    "surface_styles": {
+      "glass": "backdrop-blur-xl bg-[#11213A]/60 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)]",
+      "solid": "bg-[#11213A] border border-white/10",
+      "glow": "shadow-[0_0_30px_rgba(13,140,140,0.15)]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#0D8C8C] text-white hover:bg-[#0A7272] transition-colors rounded-none px-6 py-3 font-semibold",
+      "secondary": "bg-transparent border border-[#0D8C8C] text-[#0D8C8C] hover:bg-[#0D8C8C]/10 transition-colors rounded-none px-6 py-3 font-semibold",
+      "accent": "bg-[#E8A020] text-[#0A1628] hover:bg-[#C9881A] transition-colors rounded-none px-6 py-3 font-bold"
+    },
+    "header": "Sticky top-0 z-50 backdrop-blur-2xl bg-[#0A1628]/80 border-b border-white/10. Must contain logo, nav links, and Teal 'Get Free Audit' CTA.",
+    "footer": "py-20 bg-[#070e1a] border-t border-white/10. Include Delware LLC details, Hyderabad address, compliance badges.",
+    "floating_cta": "fixed bottom-6 right-6 z-50 bg-[#E8A020] text-[#0A1628] rounded-full px-6 py-3 font-bold shadow-lg shadow-[#E8A020]/20 hover:scale-105 transition-transform"
+  },
+  "motion_and_interaction": {
+    "scroll": "Use framer-motion for fade-in and upward translation on scroll (initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}}).",
+    "hover": "Subtle -translate-y-1 and glow on cards. Hover states on text links must change to #0D8C8C.",
+    "page_transitions": "Fade in on mount."
+  },
+  "media": {
+    "images": {
+      "hero_background": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/8d317f5e-e96b-4686-9e81-bac99eb0d597/images/4990405edde74f0c83869852eea5f3351a43d9b2abc16383dbdf38579f738144.png",
+        "description": "Premium medical office. Use with a heavy overlay (e.g., bg-[#0A1628]/80) to ensure text contrast."
+      },
+      "ai_engine": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/8d317f5e-e96b-4686-9e81-bac99eb0d597/images/a633e00a5b72c953050e5a6d26ac6c7fc902220a4de0890543ba379200108574.png",
+        "description": "ClearClaim Intelligence visual. Glowy neural network on navy."
+      },
+      "hospital_interior": {
+        "url": "https://images.pexels.com/photos/12081340/pexels-photo-12081340.jpeg",
+        "description": "Clean hospital interior. Use in About or Services sections."
+      },
+      "professionals": {
+        "url": "https://images.unsplash.com/photo-1758518727707-729d9bef1a16?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMHByb2Zlc3Npb25hbCUyMGFuYWx5emluZyUyMGRhdGF8ZW58MHx8fHwxNzc1NzUyMTc5fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Business professionals analyzing data. Good for ROI or Compliance sections."
+      }
+    },
+    "trust_badges_instruction": "DO NOT use placeholder images for badges. Use lucide-react icons combined with text in a sleek glassmorphic pill/card. For example: ShieldCheck for HIPAA, Lock for ISO 27001, FileBadge for CPC Certified.",
+    "icon_library": "lucide-react"
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure all text against the navy background passes APCA standards. Use white for primary text.",
+    "testing_attributes": "All interactive elements, forms, links, buttons, and structural navigation MUST have a data-testid attribute in kebab-case."
+  },
+  "instructions_to_main_agent": [
+    "Use raw HTML/Tailwind for marketing layout sections, but leverage Shadcn UI components for forms, modals, and interactive inputs.",
+    "Avoid the generic Vercel/Stripe card look. Implement sharp corners (rounded-none) to reinforce the authoritative McKinsey-like feel.",
+    "For the hero section animated KPI counters, use 'framer-motion' with a robust counting animation.",
+    "The Contact form modal must be triggered by the floating 'Book a Call' button.",
+    "The Pricing Page needs an interactive ROI calculator built with React state.",
+    "Build a pure JSON-based static blog system as requested.",
+    "Use .js instead of .tsx for your files.",
+    "Ensure the hero headline reads 'Your Revenue. Our Obsession.'",
+    "Every section must map to business outcomes."
+  ]
+}
